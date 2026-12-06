@@ -1,0 +1,43 @@
+{
+  "mark": {
+    "horn": {
+      "key": "h",
+      "value": "#fcd34d"
+    },
+    "hide": {
+      "key": "w",
+      "value": "#f8fafc"
+    },
+    "spot": {
+      "key": "s",
+      "value": "#334155"
+    },
+    "ear": {
+      "key": "i",
+      "value": "#f9a8d4"
+    },
+    "eye": {
+      "key": "e",
+      "value": "#0f172a"
+    },
+    "muzzle": {
+      "key": "p",
+      "value": "#fda4af"
+    },
+    "nostril": {
+      "key": "n",
+      "value": "#be185d"
+    }
+  },
+  "wordmark": {
+    "gradient": [
+      "#ffe4e6",
+      "#fecdd3",
+      "#fda4af",
+      "#fb7185",
+      "#f43f5e",
+      "#e11d48"
+    ],
+    "shadow": "#9f1239"
+  }
+}
