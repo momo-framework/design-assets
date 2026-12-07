@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/mark/momo-mark-480.png" height="144px" alt="Momo">
+  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/logo/momo-logo-256.png" height="144px" alt="Momo">
   <h1>
     momo / design-assets
   </h1>
 </div>
 
 <div align="center">
-  <b>Momo-ի կովը, նրա գույները և դրանցից ստացված ֆայլերը։</b><br/>
+  <b>Momo-ի կովը՝ նկարված լոգո, պիքսելային նշան, դրանց գույները և դրանցից ստացված ֆայլերը։</b><br/>
   SVG-ն գծում է մեկ սկրիպտ սփրայթից, ձեռքով ոչինչ չի խմբագրվում։
 </div>
 
@@ -15,6 +15,15 @@
 </div>
 
 ---
+
+## Լոգոն
+
+Նկարված կովի գլուխ, որը աչքով է անում։ Սա Momo-ի գլխավոր նկարն է README-ների, Storybook-ի, կայքերի և ավատարների համար։ Աղբյուրը `source/momo-logo.png`-ն է, 1280 x 1280, պատրաստված Gemini-ով։ `scripts/logo.mjs`-ը կտրում է դատարկ եզրերը, գլխի շուրջը թողնում է 4% և գրում քառակուսի ֆայլեր։
+
+| Ֆայլ | Ինչ |
+| --- | --- |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.png` | լոգոն PNG-ով, կողմը անվան մեջ, մինչև 512-ը պալիտրայով PNG |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.webp` | նույնը WebP-ով, 1,4-ից 57 կԲ |
 
 ## Նշանը
 
@@ -45,10 +54,11 @@
 ## Կառուցում
 
 ```bash
-node scripts/build.mjs
+npm install
+npm run build
 ```
 
-Սկրիպտը գրում է `svg/mark`-ը `tokens/sprite.json`-ից և `tokens/colors.json`-ից։ PNG-ները այդ SVG-ների սքրինշոթներն են։
+`scripts/build.mjs`-ը գրում է `svg/mark`-ը `tokens/sprite.json`-ից և `tokens/colors.json`-ից։ Նշանի PNG-ները այդ SVG-ների սքրինշոթներն են։ `scripts/logo.mjs`-ը sharp-ով գրում է `png/logo`-ն `source/momo-logo.png`-ից։
 
 ## Լիցենզիա
 

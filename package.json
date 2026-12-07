@@ -1,0 +1,11 @@
+{
+  "name": "momo-design-assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/logo.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

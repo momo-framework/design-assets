@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/mark/momo-mark-480.png" height="144px" alt="Momo">
+  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/logo/momo-logo-256.png" height="144px" alt="Momo">
   <h1>
     momo / design-assets
   </h1>
 </div>
 
 <div align="center">
-  <b>The cow of Momo, its colours and the files made from them.</b><br/>
+  <b>The cow of Momo: a drawn logo, a pixel sign, their colours and the files made from them.</b><br/>
   SVG is drawn by one script from the sprite, nothing is edited by hand.
 </div>
 
@@ -15,6 +15,15 @@
 </div>
 
 ---
+
+## The logo
+
+A drawn cow head with one eye winking, the main picture of Momo for READMEs, Storybook, sites and avatars. The source is `source/momo-logo.png`, 1280 by 1280, made with Gemini. `scripts/logo.mjs` cuts away the empty border, leaves 4% around the head and writes square files.
+
+| File | What |
+| --- | --- |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.png` | the logo in PNG, side in the name, palette PNG up to 512 |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.webp` | the same in WebP, 1.4 kB to 57 kB |
 
 ## The sign
 
@@ -45,10 +54,11 @@ Links to a file go to `https://raw.githubusercontent.com/momo-framework/design-a
 ## Build
 
 ```bash
-node scripts/build.mjs
+npm install
+npm run build
 ```
 
-It writes `svg/mark` from `tokens/sprite.json` and `tokens/colors.json`. The PNG files are screenshots of those SVGs.
+`scripts/build.mjs` writes `svg/mark` from `tokens/sprite.json` and `tokens/colors.json`. The PNG files of the mark are screenshots of those SVGs. `scripts/logo.mjs` writes `png/logo` from `source/momo-logo.png` with sharp.
 
 ## License
 

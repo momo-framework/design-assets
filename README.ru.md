@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/mark/momo-mark-480.png" height="144px" alt="Momo">
+  <img src="https://raw.githubusercontent.com/momo-framework/design-assets/main/png/logo/momo-logo-256.png" height="144px" alt="Momo">
   <h1>
     momo / design-assets
   </h1>
 </div>
 
 <div align="center">
-  <b>Коровка Momo, её цвета и файлы из них.</b><br/>
+  <b>Коровка Momo: нарисованный логотип, пиксельный знак, их цвета и файлы из них.</b><br/>
   SVG рисует один скрипт из спрайта, руками ничего не правится.
 </div>
 
@@ -15,6 +15,15 @@
 </div>
 
 ---
+
+## Логотип
+
+Нарисованная голова коровы, которая подмигивает одним глазом. Это главная картинка Momo для README, Storybook, сайтов и аватаров. Исходник `source/momo-logo.png`, 1280 на 1280, сделан в Gemini. `scripts/logo.mjs` срезает пустые поля, оставляет 4% вокруг головы и пишет квадратные файлы.
+
+| Файл | Что |
+| --- | --- |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.png` | логотип в PNG, сторона в имени, до 512 в PNG с палитрой |
+| `png/logo/momo-logo-{32,64,128,256,512,1024}.webp` | то же в WebP, от 1,4 до 57 кБ |
 
 ## Знак
 
@@ -45,10 +54,11 @@
 ## Сборка
 
 ```bash
-node scripts/build.mjs
+npm install
+npm run build
 ```
 
-Скрипт пишет `svg/mark` из `tokens/sprite.json` и `tokens/colors.json`. PNG сняты с этих SVG.
+`scripts/build.mjs` пишет `svg/mark` из `tokens/sprite.json` и `tokens/colors.json`. PNG знака сняты с этих SVG. `scripts/logo.mjs` пишет `png/logo` из `source/momo-logo.png` через sharp.
 
 ## Лицензия
 
